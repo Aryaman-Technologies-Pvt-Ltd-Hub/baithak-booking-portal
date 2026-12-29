@@ -59,7 +59,7 @@
   <!-- Hero Section -->
   <header class="hero" id="home">
     <div class="hero-bg-right" aria-hidden="true">
-      <img src="images/shankar-maharaj.jpg" alt="" />
+      <img src="images/shankar-maharaj.jpg" alt="" fetchpriority="high" decoding="async" />
     </div>
     <div class="hero-inner">
       <div class="hero-content">
@@ -93,12 +93,12 @@
   <main id="main">
     <!-- About Section -->
     <section class="section" id="about">
-      <div class="section-title">
+      <div class="section-title reveal">
         <span data-mr="आध्यात्मिक सेवा" data-en="Divine Guidance">आध्यात्मिक सेवा</span>
         <h2 class="serif-heading" data-mr=" ॲड. चैतन्य दीक्षित यांच्याविषयी" data-en="About Advocate Chaitanya Dixit"> ॲड. चैतन्य दीक्षित यांच्याविषयी</h2>
       </div>
       <div class="about-grid">
-        <div class="card about-bio-card">
+        <div class="card about-bio-card reveal reveal-delay-1">
           <p class="about-lead" data-mr="ॲड. चैतन्य दीक्षित हे श्री सद्गुरु शंकर महाराज यांच्या कृपाशीर्वादाने भक्तांना आध्यात्मिक व वैयक्तिक जीवनातील अडचणींवर सखोल व शांत मार्गदर्शन करतात. प्रत्येक गुरुवार सायंकाळी होणारी ही बैठक केवळ पूर्वनोंदणी केलेल्या भक्तांसाठी मर्यादित असते, जेणेकरून प्रत्येक भक्ताला पुरेसा वेळ आणि शांततेत मार्गदर्शन मिळेल."
              data-en="Advocate Chaitanya Dixit guides devotees through spiritual and personal challenges with the grace and blessings of Shree Sadguru Shankar Maharaj. The Thursday evening Baithak is strictly by prior appointment so every devotee receives dedicated time and peaceful guidance.">
             ॲड. चैतन्य दीक्षित हे श्री सद्गुरु शंकर महाराज यांच्या कृपाशीर्वादाने भक्तांना आध्यात्मिक व वैयक्तिक जीवनातील अडचणींवर सखोल व शांत मार्गदर्शन करतात. प्रत्येक गुरुवार सायंकाळी होणारी ही बैठक केवळ पूर्वनोंदणी केलेल्या भक्तांसाठी मर्यादित असते, जेणेकरून प्रत्येक भक्ताला पुरेसा वेळ आणि शांततेत मार्गदर्शन मिळेल.
@@ -123,9 +123,9 @@
           </div>
         </div>
 
-        <div class="card lotus-card">
+        <div class="card lotus-card reveal reveal-delay-2">
           <div class="lotus-media">
-            <img src="images/hero-baithak.jpg" alt="Traditional Baithak Sanctuary" loading="lazy" />
+            <img src="images/hero-baithak.jpg" alt="Traditional Baithak Sanctuary" loading="lazy" decoding="async" />
           </div>
           <div class="sacred-lines">
             <div>॥ श्री स्वामी समर्थ ॥</div>
@@ -138,13 +138,13 @@
 
     <!-- Booking Section -->
     <section class="section" id="booking">
-      <div class="section-title">
+      <div class="section-title reveal">
         <span data-mr="पूर्वनोंदणी" data-en="Appointment Reservation">पूर्वनोंदणी</span>
         <h2 class="serif-heading" data-mr="गुरुवार सायंकाळ बैठक नोंदणी" data-en="Thursday Evening Baithak Booking">गुरुवार सायंकाळ बैठक नोंदणी</h2>
       </div>
 
       <div class="booking-grid">
-        <div class="card">
+        <div class="card reveal reveal-delay-1">
           <form id="bookingForm" onsubmit="submitBooking(event)">
             <div class="form-row">
               <div class="form-group">
@@ -202,7 +202,7 @@
         </div>
 
         <!-- Side Guide -->
-        <aside class="card guide-card" style="background: var(--bg-sand);">
+        <aside class="card guide-card reveal reveal-delay-2" style="background: var(--bg-sand);">
           <h3 class="serif-heading" style="color: var(--maroon); margin-bottom: 1rem;" data-mr="महत्त्वाच्या सूचना" data-en="Important Guidelines">महत्त्वाच्या सूचना</h3>
           <ul class="guidelines-list">
             <li>
@@ -227,13 +227,13 @@
 
     <!-- Timings & Venue -->
     <section class="section" id="venue">
-      <div class="section-title">
+      <div class="section-title reveal">
         <span data-mr="संपर्क व स्थळ" data-en="Visit Us">संपर्क व स्थळ</span>
         <h2 class="serif-heading" data-mr="बैठकीची वेळ व कार्यालयाचा पत्ता" data-en="Baithak Timings & Office Address">बैठकीची वेळ व कार्यालयाचा पत्ता</h2>
       </div>
       <div class="venue-grid">
         <div class="venue-details">
-          <div class="card info-item">
+          <div class="card info-item reveal reveal-delay-1">
             <div class="info-icon" aria-hidden="true"><i class="bi bi-geo-alt-fill"></i></div>
             <div>
               <h3 data-mr="बैठकीचे ठिकाण" data-en="Guidance Venue">बैठकीचे ठिकाण</h3>
@@ -247,7 +247,7 @@
             </div>
           </div>
 
-          <div class="card info-item">
+          <div class="card info-item reveal reveal-delay-2">
             <div class="info-icon" aria-hidden="true"><i class="bi bi-clock-fill"></i></div>
             <div>
               <h3 data-mr="बैठकीची वेळ" data-en="Session Timings">बैठकीची वेळ</h3>
@@ -257,7 +257,7 @@
             </div>
           </div>
 
-          <div class="card info-item">
+          <div class="card info-item reveal reveal-delay-3">
             <div class="info-icon" aria-hidden="true"><i class="bi bi-person-check-fill"></i></div>
             <div>
               <h3 data-mr="उपस्थिती सूचना" data-en="Arrival & Etiquette">उपस्थिती सूचना</h3>
@@ -268,7 +268,7 @@
           </div>
         </div>
 
-        <div class="card venue-map-card">
+        <div class="card venue-map-card reveal reveal-delay-2">
           <iframe
             title="Model Colony, Pune Map"
             src="https://maps.google.com/maps?q=Model%20Colony%2C%20Shivajinagar%2C%20Pune%20411016&t=&z=15&ie=UTF8&iwloc=&output=embed"
