@@ -218,10 +218,17 @@
     border: 2px solid var(--gold-light);
     box-shadow: 0 6px 18px rgba(94, 23, 27, 0.35);
     font-size: 1.15rem;
+    line-height: 1;
     text-decoration: none;
     z-index: 90;
     animation: floatDownCue 1.8s ease-in-out infinite;
     transition: opacity 0.25s ease, visibility 0.25s ease;
+  }
+  .mobile-scroll-cue i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
   }
   .mobile-scroll-cue.hidden {
     opacity: 0;
