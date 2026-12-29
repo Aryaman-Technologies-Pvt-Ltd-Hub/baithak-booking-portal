@@ -120,10 +120,10 @@
       document.getElementById('confirmationBox').classList.add('show');
       document.getElementById('confToken').textContent = token;
       document.getElementById('confDetails').textContent =
-        `${payload.name} | ${payload.date} @ ${payload.slot} | Jai Shankar Pratishthan, 941/8, Sudarshan Society, Canal Road, Model Colony, Shivajinagar, Pune`;
+        `${payload.name} | ${payload.date} @ ${payload.slot} | Jai Shankar Pratishthan, 941/8, Sudarshan Society, Pramod Dixit Chowk, Canal Road, Model Colony, Shivajinagar, Pune`;
 
       document.getElementById('confWaBtn').onclick = () => {
-        const msg = `|| श्री शंकर महाराज प्रसन्न ||\nToken: ${token}\nनाव: ${payload.name}\nतारीख: ${payload.date}\nवेळ: ${payload.slot}\nठिकाण: जय शंकर प्रतिष्ठान, ९४१/८, सुदर्शन सोसायटी, कॅनॉल रोड, मॉडेल कॉलनी, शिवाजीनगर, पुणे`;
+        const msg = `|| श्री शंकर महाराज प्रसन्न ||\nToken: ${token}\nनाव: ${payload.name}\nतारीख: ${payload.date}\nवेळ: ${payload.slot}\nठिकाण: जय शंकर प्रतिष्ठान, ९४१/८, सुदर्शन सोसायटी, प्रमोद दीक्षित चौक, कॅनॉल रोड, मॉडेल कॉलनी, शिवाजीनगर, पुणे`;
         window.handleWhatsAppClick(msg);
       };
     } catch (err) {
