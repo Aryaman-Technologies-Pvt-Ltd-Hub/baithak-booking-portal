@@ -45,9 +45,9 @@ function jsonOut(obj) {
 
 function verifyAdmin(user, pass) {
   const props = PropertiesService.getScriptProperties();
-  const expectedUser = props.getProperty('ADMIN_USER') || 'admin';
-  const expectedPass = props.getProperty('ADMIN_PASS') || 'shankar123';
-  return user === expectedUser && pass === expectedPass;
+  const expectedUser = (props.getProperty('ADMIN_USER') || 'admin').trim();
+  const expectedPass = (props.getProperty('ADMIN_PASS') || 'shankar123').trim();
+  return String(user || '').trim() === expectedUser && String(pass || '').trim() === expectedPass;
 }
 
 function getSetting(settingsSheet, key) {

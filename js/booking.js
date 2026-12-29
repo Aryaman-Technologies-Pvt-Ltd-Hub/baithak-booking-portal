@@ -43,7 +43,7 @@
         if (data && data.ok) {
           bookedSet = new Set(data.booked || []);
           blockedSet = new Set(data.blocked || []);
-          if (typeof data.waNumber === 'string' && data.waNumber.trim()) {
+          if (typeof data.waNumber === 'string') {
             localStorage.setItem('sm_wa_number', data.waNumber.trim());
           }
         }

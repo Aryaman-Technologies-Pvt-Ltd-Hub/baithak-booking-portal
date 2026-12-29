@@ -13,8 +13,14 @@
   window.adminLogin = async function () {
     const u = document.getElementById('adminUser').value.trim();
     const p = document.getElementById('adminPass').value.trim();
+    const loginBtn = document.getElementById('adminLoginBtn');
+    const origText = loginBtn ? loginBtn.textContent : '';
 
     if (window.SheetsAPI && window.SheetsAPI.isConfigured()) {
+      if (loginBtn) {
+        loginBtn.disabled = true;
+        loginBtn.textContent = window.currentLang === 'mr' ? 'लॉगिन होत आहे...' : 'Logging in...';
+      }
       try {
         const res = await window.SheetsAPI.post({ action: 'admin_list', user: u, pass: p });
         if (!res || !res.ok) {
@@ -25,12 +31,17 @@
         remoteAppts = res.appointments || [];
         remoteBlocked = res.blocked || {};
         if (typeof res.waNumber === 'string') {
-          localStorage.setItem('sm_wa_number', res.waNumber);
+          localStorage.setItem('sm_wa_number', res.waNumber.trim());
         }
       } catch (err) {
         alert('Unable to reach Google Sheets backend.');
         console.error(err);
         return;
+      } finally {
+        if (loginBtn) {
+          loginBtn.disabled = false;
+          loginBtn.textContent = origText;
+        }
       }
     } else {
       if (u !== 'admin' || p !== 'shankar123') {
