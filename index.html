@@ -389,7 +389,7 @@
 
       <!-- Login View -->
       <form id="adminLoginView" style="max-width: 360px; margin: 2.5rem auto; text-align: center;" onsubmit="event.preventDefault(); adminLogin();">
-        <h3 id="adminModalTitle" class="serif-heading" style="color: var(--maroon); margin-bottom: 1.15rem;" data-mr="अॅडमिन लॉगिन" data-en="Admin Portal Login">अॅडमिन लॉगिन</h3>
+        <h3 id="adminModalTitle" class="serif-heading" style="color: var(--maroon); margin-bottom: 1.15rem;" data-mr=" ॲडमिन लॉगिन" data-en="Admin Portal Login"> ॲडमिन लॉगिन</h3>
         <div class="form-group" style="text-align: left;">
           <label for="adminUser" data-mr="युझरनेम" data-en="Username">युझरनेम</label>
           <input type="text" id="adminUser" class="form-control" placeholder="Username" autocomplete="username" required />
@@ -404,7 +404,7 @@
       <!-- Dashboard View -->
       <div id="adminDashView" style="display: none;">
         <div class="admin-dash-header">
-          <h3 class="serif-heading" style="color: var(--maroon);" data-mr="अॅडमिन डॅशबोर्ड" data-en="Admin Dashboard">अॅडमिन डॅशबोर्ड</h3>
+          <h3 class="serif-heading" style="color: var(--maroon);" data-mr=" ॲडमिन डॅशबोर्ड" data-en="Admin Dashboard"> ॲडमिन डॅशबोर्ड</h3>
           <div class="admin-header-actions">
             <button type="button" class="action-btn" id="adminRefreshBtn" onclick="refreshAdminData()">
               <i class="bi bi-arrow-clockwise" aria-hidden="true"></i>
@@ -444,21 +444,56 @@
         </div>
 
         <div id="tab-slots" class="admin-tab-pane" style="display: none;">
-          <div class="form-group" style="max-width: 280px;">
-            <label for="adminBlockDate">Select Date to Block/Unblock Slots</label>
-            <input type="date" id="adminBlockDate" class="form-control" onchange="renderAdminBlockSlots()" />
+          <div class="admin-panel-card">
+            <div class="admin-panel-head">
+              <div>
+                <h4 data-mr="तारीख निवडा आणि वेळ बंद/सुरू करा" data-en="Manage Slot Availability">तारीख निवडा आणि वेळ बंद/सुरू करा</h4>
+                <p data-mr="कोणत्याही तारखेचे स्लॉट्स बंद (Blocked) किंवा उपलब्ध (Available) करण्यासाठी स्लॉटवर क्लिक करा." data-en="Select a date and click any time slot below to toggle Blocked or Available status.">कोणत्याही तारखेचे स्लॉट्स बंद (Blocked) किंवा उपलब्ध (Available) करण्यासाठी स्लॉटवर क्लिक करा.</p>
+              </div>
+              <div class="form-group" style="margin-bottom: 0; min-width: 220px;">
+                <label for="adminBlockDate" data-mr="तारीख निवडा" data-en="Select Date">तारीख निवडा</label>
+                <input type="date" id="adminBlockDate" class="form-control" onchange="renderAdminBlockSlots()" />
+              </div>
+            </div>
+            <div class="slots-grid admin-slots-grid" id="adminBlockGrid"></div>
+            <div class="admin-slot-legend">
+              <span><i class="bi bi-check-circle" style="color: var(--success);"></i> <span data-mr="उपलब्ध" data-en="Available">उपलब्ध</span></span>
+              <span><i class="bi bi-slash-circle" style="color: var(--maroon);"></i> <span data-mr="बंद (Blocked)" data-en="Blocked">बंद (Blocked)</span></span>
+            </div>
           </div>
-          <div class="slots-grid" id="adminBlockGrid"></div>
-          <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.75rem;">Click a slot pill to toggle Blocked / Available status for this date.</p>
         </div>
 
-        <div id="tab-settings" class="admin-tab-pane" style="display: none; max-width: 440px;">
-          <div class="form-group">
-            <label for="adminWaNumber">Official WhatsApp Business Number (with country code, e.g., 9198XXXXXXXX)</label>
-            <input type="text" id="adminWaNumber" class="form-control" placeholder="Leave blank until ready" />
+        <div id="tab-settings" class="admin-tab-pane" style="display: none;">
+          <div class="admin-wa-layout">
+            <div class="admin-panel-card">
+              <h4 data-mr="WhatsApp क्रमांक सेटिंग्ज" data-en="WhatsApp Number Configuration">WhatsApp क्रमांक सेटिंग्ज</h4>
+              <div class="form-group" style="margin-top: 0.85rem;">
+                <label for="adminWaNumber" data-mr="अधिकृत WhatsApp क्रमांक (country code सह, उदा. 9198XXXXXXXX)" data-en="Official WhatsApp Business Number (with country code, e.g., 9198XXXXXXXX)">अधिकृत WhatsApp क्रमांक (country code सह, उदा. 9198XXXXXXXX)</label>
+                <input type="text" id="adminWaNumber" class="form-control" placeholder="9198XXXXXXXX (or leave blank)" />
+              </div>
+              <div style="display: flex; gap: 0.65rem; flex-wrap: wrap;">
+                <button type="button" class="btn btn-whatsapp" onclick="saveWaSettings()">
+                  <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                  <span data-mr="क्रमांक जतन करा" data-en="Save Number">क्रमांक जतन करा</span>
+                </button>
+                <button type="button" class="btn btn-outline" onclick="clearWaSettings()">
+                  <i class="bi bi-x-circle" aria-hidden="true"></i>
+                  <span data-mr="क्रमांक काढा" data-en="Clear">क्रमांक काढा</span>
+                </button>
+              </div>
+              <p id="waSaveStatus" style="font-size: 0.86rem; color: var(--success); margin-top: 0.75rem;"></p>
+            </div>
+
+            <div class="admin-panel-card admin-wa-guide">
+              <h4><i class="bi bi-info-circle-fill" style="color: var(--saffron);"></i> <span data-mr="WhatsApp वापरण्याची पद्धत" data-en="How to Use WhatsApp Integration">WhatsApp वापरण्याची पद्धत</span></h4>
+              <ol class="wa-steps-list">
+                <li data-mr="१० अंकी मोबाईल क्रमांकाआधी 91 जोडून क्रमांक टाका (उदा. 919822001122) — '+' किंवा स्पेस वापरू नका." data-en="Enter your 10-digit mobile number prefixed with 91 (e.g., 919822001122) without '+' or spaces.">१० अंकी मोबाईल क्रमांकाआधी 91 जोडून क्रमांक टाका (उदा. 919822001122) — '+' किंवा स्पेस वापरू नका.</li>
+                <li data-mr="'क्रमांक जतन करा' वर क्लिक करा — हा क्रमांक Google Sheets च्या Settings टॅबमध्ये जतन होतो." data-en="Click 'Save Number' — it is stored centrally in your Google Sheet's Settings tab."> 'क्रमांक जतन करा' वर क्लिक करा — हा क्रमांक Google Sheets च्या Settings टॅबमध्ये जतन होतो.</li>
+                <li data-mr="सक्रिय झाल्यावर, वेबसाइटवरील सर्व WhatsApp बटणे (नोंदणी, टोकन पुष्टी, फूटर) थेट तुमच्या WhatsApp वर पूर्व-भरलेल्या संदेशासह उघडतील." data-en="Once active, all WhatsApp buttons (Hero, Booking Confirmation, Footer) open wa.me directly with a pre-filled devotee message and Token ID.">सक्रिय झाल्यावर, वेबसाइटवरील सर्व WhatsApp बटणे (नोंदणी, टोकन पुष्टी, फूटर) थेट तुमच्या WhatsApp वर पूर्व-भरलेल्या संदेशासह उघडतील.</li>
+                <li data-mr="सेवा तात्पुरती बंद ठेवायची असल्यास 'क्रमांक काढा' वर क्लिक करा — भक्तांना आपोआप 'लवकरच उपलब्ध' सूचना दिसेल." data-en="To pause WhatsApp anytime, click 'Clear' — visitors will automatically see the Coming Soon notice redirecting to online booking.">सेवा तात्पुरती बंद ठेवायची असल्यास 'क्रमांक काढा' वर क्लिक करा — भक्तांना आपोआप 'लवकरच उपलब्ध' सूचना दिसेल.</li>
+              </ol>
+            </div>
           </div>
-          <button type="button" class="btn btn-whatsapp" onclick="saveWaSettings()">Save WhatsApp Number</button>
-          <p id="waSaveStatus" style="font-size: 0.84rem; color: var(--success); margin-top: 0.5rem;"></p>
         </div>
       </div>
     </div>

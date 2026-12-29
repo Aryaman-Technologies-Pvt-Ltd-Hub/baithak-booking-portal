@@ -99,6 +99,27 @@
     }
   };
 
+  function formatAdminDate(val) {
+    if (!val) return '—';
+    const d = new Date(val);
+    if (!isNaN(d.getTime()) && String(val).includes('GMT')) {
+      return d.toLocaleDateString('en-IN', { day: '2-digit', month: 'short', year: 'numeric' });
+    }
+    return String(val);
+  }
+
+  function formatAdminTime(val) {
+    if (!val) return '—';
+    const s = String(val);
+    if (s.includes('GMT')) {
+      const d = new Date(s);
+      if (!isNaN(d.getTime())) {
+        return d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', hour12: true });
+      }
+    }
+    return s;
+  }
+
   window.renderAdminAppts = function () {
     const tbody = document.getElementById('adminApptRows');
     const statsEl = document.getElementById('adminStats');
@@ -127,16 +148,24 @@
     }
     tbody.innerHTML = list.map((a, idx) => `
       <tr>
-        <td><strong>${a.token}</strong></td>
-        <td>${a.name}</td>
-        <td><a href="tel:${a.phone}" style="color:var(--maroon);text-decoration:none;font-weight:500;">${a.phone}</a></td>
-        <td>${a.date}<br/><small style="color:var(--text-muted);">${a.slot}</small></td>
+        <td class="nowrap-cell"><strong>${a.token}</strong></td>
+        <td class="nowrap-cell">${a.name}</td>
+        <td class="nowrap-cell"><a href="tel:${a.phone}" style="color:var(--maroon);text-decoration:none;font-weight:500;">${a.phone}</a></td>
+        <td class="nowrap-cell">${formatAdminDate(a.date)}<br/><small style="color:var(--text-muted);">${formatAdminTime(a.slot)}</small></td>
         <td class="note-cell">${a.note || '—'}</td>
-        <td><span class="badge badge-${a.status.toLowerCase()}">${a.status}</span></td>
-        <td>
-          <button type="button" class="action-btn" onclick="updateStatus(${idx}, 'Approved')">Approve</button>
-          <button type="button" class="action-btn" onclick="updateStatus(${idx}, 'Completed')">Done</button>
-          <button type="button" class="action-btn" onclick="updateStatus(${idx}, 'Cancelled')">Cancel</button>
+        <td class="nowrap-cell"><span class="badge badge-${a.status.toLowerCase()}">${a.status}</span></td>
+        <td class="nowrap-cell">
+          <div class="action-icon-group">
+            <button type="button" class="icon-action-btn btn-approve" data-tooltip="Approve" aria-label="Approve" onclick="updateStatus(${idx}, 'Approved')">
+              <i class="bi bi-check-lg" aria-hidden="true"></i>
+            </button>
+            <button type="button" class="icon-action-btn btn-done" data-tooltip="Done" aria-label="Done" onclick="updateStatus(${idx}, 'Completed')">
+              <i class="bi bi-check2-all" aria-hidden="true"></i>
+            </button>
+            <button type="button" class="icon-action-btn btn-cancel" data-tooltip="Cancel" aria-label="Cancel" onclick="updateStatus(${idx}, 'Cancelled')">
+              <i class="bi bi-x-lg" aria-hidden="true"></i>
+            </button>
+          </div>
         </td>
       </tr>
     `).join('');
@@ -229,5 +258,11 @@
         ? `Saved! Active WhatsApp number: ${val}`
         : 'Cleared! WhatsApp button will show the coming-soon notice.';
     }
+  };
+
+  window.clearWaSettings = async function () {
+    const input = document.getElementById('adminWaNumber');
+    if (input) input.value = '';
+    await window.saveWaSettings();
   };
 })();
