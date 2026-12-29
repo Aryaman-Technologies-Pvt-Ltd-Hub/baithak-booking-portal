@@ -48,14 +48,20 @@
   document.addEventListener('DOMContentLoaded', () => {
     window.setLang(window.currentLang);
 
-    // Scroll progress bar
+    // Scroll progress bar & mobile scroll cue
     const progressBar = document.getElementById('scrollProgressBar');
-    if (progressBar) {
+    const scrollCue = document.getElementById('mobileScrollCue');
+    if (progressBar || scrollCue) {
       window.addEventListener('scroll', () => {
         const scrollTop = window.scrollY;
-        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-        const pct = docHeight > 0 ? Math.min(100, (scrollTop / docHeight) * 100) : 0;
-        progressBar.style.width = pct + '%';
+        if (progressBar) {
+          const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+          const pct = docHeight > 0 ? Math.min(100, (scrollTop / docHeight) * 100) : 0;
+          progressBar.style.width = pct + '%';
+        }
+        if (scrollCue) {
+          scrollCue.classList.toggle('hidden', scrollTop > 80);
+        }
       }, { passive: true });
     }
 
