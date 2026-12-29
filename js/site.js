@@ -51,6 +51,16 @@
     // Scroll progress bar & mobile scroll cue
     const progressBar = document.getElementById('scrollProgressBar');
     const scrollCue = document.getElementById('mobileScrollCue');
+    if (scrollCue) {
+      scrollCue.addEventListener('click', (e) => {
+        const actions = document.getElementById('heroActions');
+        if (!actions) return;
+        e.preventDefault();
+        const rect = actions.getBoundingClientRect();
+        const targetY = window.scrollY + rect.bottom - window.innerHeight + 24;
+        window.scrollTo({ top: Math.max(0, targetY), behavior: 'smooth' });
+      });
+    }
     if (progressBar || scrollCue) {
       window.addEventListener('scroll', () => {
         const scrollTop = window.scrollY;
