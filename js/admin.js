@@ -74,22 +74,60 @@
     document.getElementById('tab-' + tab).style.display = 'block';
   };
 
+  window.refreshAdminData = async function () {
+    if (!window.SheetsAPI || !window.SheetsAPI.isConfigured() || !adminSession.user) {
+      window.renderAdminAppts();
+      window.renderAdminBlockSlots();
+      return;
+    }
+    const btn = document.getElementById('adminRefreshBtn');
+    if (btn) btn.disabled = true;
+    try {
+      const res = await window.SheetsAPI.post({ action: 'admin_list', ...adminSession });
+      if (res && res.ok) {
+        remoteAppts = res.appointments || [];
+        remoteBlocked = res.blocked || {};
+        window.renderAdminAppts();
+        window.renderAdminBlockSlots();
+      }
+    } finally {
+      if (btn) btn.disabled = false;
+    }
+  };
+
   window.renderAdminAppts = function () {
     const tbody = document.getElementById('adminApptRows');
+    const statsEl = document.getElementById('adminStats');
     if (!tbody) return;
     const usingSheets = window.SheetsAPI && window.SheetsAPI.isConfigured();
     const list = usingSheets ? remoteAppts : window.getAppointments();
 
+    if (statsEl) {
+      const counts = {
+        Total: list.length,
+        Pending: list.filter((a) => a.status === 'Pending').length,
+        Approved: list.filter((a) => a.status === 'Approved').length,
+        Completed: list.filter((a) => a.status === 'Completed').length
+      };
+      statsEl.innerHTML = Object.entries(counts).map(([label, val]) => `
+        <div class="admin-stat-card">
+          <div class="admin-stat-label">${label}</div>
+          <div class="admin-stat-value">${val}</div>
+        </div>
+      `).join('');
+    }
+
     if (!list.length) {
-      tbody.innerHTML = '<tr><td colspan="6" style="text-align:center;color:#6b574e;">No appointments booked yet.</td></tr>';
+      tbody.innerHTML = '<tr><td colspan="7" style="text-align:center;color:#6b574e;padding:2rem;">No appointments booked yet.</td></tr>';
       return;
     }
     tbody.innerHTML = list.map((a, idx) => `
       <tr>
         <td><strong>${a.token}</strong></td>
         <td>${a.name}</td>
-        <td>${a.phone}</td>
-        <td>${a.date}<br/><small>${a.slot}</small></td>
+        <td><a href="tel:${a.phone}" style="color:var(--maroon);text-decoration:none;font-weight:500;">${a.phone}</a></td>
+        <td>${a.date}<br/><small style="color:var(--text-muted);">${a.slot}</small></td>
+        <td class="note-cell">${a.note || '—'}</td>
         <td><span class="badge badge-${a.status.toLowerCase()}">${a.status}</span></td>
         <td>
           <button type="button" class="action-btn" onclick="updateStatus(${idx}, 'Approved')">Approve</button>

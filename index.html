@@ -98,7 +98,7 @@
         <div class="card about-bio-card">
           <p class="about-lead" data-mr=" ॲड. चैतन्य दीक्षित हे श्री सद्गुरु शंकर महाराज यांच्या कृपाशीर्वादाने भक्तांना आध्यात्मिक व वैयक्तिक जीवनातील अडचणींवर सखोल व शांत मार्गदर्शन करतात. प्रत्येक गुरुवार सायंकाळी होणारी ही बैठक केवळ पूर्वनोंदणी केलेल्या भक्तांसाठी मर्यादित असते, जेणेकरून प्रत्येकाला पुरेसा वेळ आणि एकांत मार्गदर्शन मिळेल."
              data-en="Advocate Chaitanya Dixit guides devotees through spiritual and personal challenges with the grace and blessings of Shree Sadguru Shankar Maharaj. The Thursday evening Baithak is strictly by prior appointment so every devotee receives dedicated time and peaceful guidance.">
-             ॲड. चैतन्य दीक्षित हे श्री सद्गुरु शंकर महाराज यांच्या कृपाशीर्वादाने भक्तांना आध्यात्मिक व वैयक्तिक जीवनातील अडचणींवर सखोल व शांत मार्गदर्शन करतात. प्रत्येक गुरुवार सायंकाळी होणारी ही बैठक केवळ पूर्वनोंदणी केलेल्या भक्तांसाठी मर्यादित असते, जेणेकरून प्रत्येकाला पुरेसा वेळ आणि एकांत मार्गदर्शन मिळेल.
+             ॲड. चैतन्य दीक्षित हे श्री सद्गुरु शंकर महाराज यांच्या कृपाशीर्वादाने भक्तांना आध्यात्मिक व वैयक्तिक जीवनातील अडचणींवर सखोल व शांत मार्गदर्शन करतात. प्रत्येक गुरुवार सायंकाळी होणारी ही बैठक केवळ पूर्वनोंदणी केलेल्या भक्तांसाठी मर्यादित असते, जेणेकरून प्रत्येक भक्ताला पुरेसा वेळ आणि शांततेत मार्गदर्शन मिळेल.
           </p>
           <p class="about-sub" data-mr="या वेब पोर्टलवरून अथवा WhatsApp द्वारे आपण सहज आपली वेळ आरक्षित करू शकता आणि आपला टोकन क्रमांक प्राप्त करू शकता."
              data-en="You can conveniently reserve your Thursday evening slot and receive a confirmation Token ID either directly through this web portal or via WhatsApp once activated.">
@@ -384,11 +384,11 @@
 
   <!-- Admin Portal Modal -->
   <div class="modal-overlay" id="adminModal" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle">
-    <div class="modal-box">
+    <div class="modal-box admin-modal-box">
       <button type="button" class="modal-close" aria-label="Close" onclick="closeModal('adminModal')">&times;</button>
 
       <!-- Login View -->
-      <form id="adminLoginView" style="max-width: 360px; margin: 1.5rem auto; text-align: center;" onsubmit="event.preventDefault(); adminLogin();">
+      <form id="adminLoginView" style="max-width: 360px; margin: 2.5rem auto; text-align: center;" onsubmit="event.preventDefault(); adminLogin();">
         <h3 id="adminModalTitle" class="serif-heading" style="color: var(--maroon); margin-bottom: 1.15rem;" data-mr="अॅडमिन लॉगिन" data-en="Admin Portal Login">अॅडमिन लॉगिन</h3>
         <div class="form-group" style="text-align: left;">
           <label for="adminUser" data-mr="युझरनेम" data-en="Username">युझरनेम</label>
@@ -403,26 +403,37 @@
 
       <!-- Dashboard View -->
       <div id="adminDashView" style="display: none;">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; padding-right: 2rem;">
-          <h3 class="serif-heading" style="color: var(--maroon);"> ॲडमिन डॅशबोर्ड / Admin Dashboard</h3>
-          <button type="button" class="action-btn" onclick="adminLogout()">Logout</button>
+        <div class="admin-dash-header">
+          <h3 class="serif-heading" style="color: var(--maroon);" data-mr="अॅडमिन डॅशबोर्ड" data-en="Admin Dashboard">अॅडमिन डॅशबोर्ड</h3>
+          <div class="admin-header-actions">
+            <button type="button" class="action-btn" id="adminRefreshBtn" onclick="refreshAdminData()">
+              <i class="bi bi-arrow-clockwise" aria-hidden="true"></i>
+              <span data-mr="रिफ्रेश" data-en="Refresh">रिफ्रेश</span>
+            </button>
+            <button type="button" class="action-btn" onclick="adminLogout()">
+              <i class="bi bi-box-arrow-right" aria-hidden="true"></i>
+              <span data-mr="लॉगआउट" data-en="Logout">लॉगआउट</span>
+            </button>
+          </div>
         </div>
 
         <div class="admin-tabs">
-          <button type="button" class="admin-tab active" onclick="switchAdminTab('appointments', this)">Appointments</button>
-          <button type="button" class="admin-tab" onclick="switchAdminTab('slots', this)">Block Slots / Holidays</button>
-          <button type="button" class="admin-tab" onclick="switchAdminTab('settings', this)">WhatsApp Settings</button>
+          <button type="button" class="admin-tab active" onclick="switchAdminTab('appointments', this)" data-mr="नोंदणी यादी" data-en="Appointments">नोंदणी यादी</button>
+          <button type="button" class="admin-tab" onclick="switchAdminTab('slots', this)" data-mr="वेळ बंद करा" data-en="Block Slots / Holidays">वेळ बंद करा</button>
+          <button type="button" class="admin-tab" onclick="switchAdminTab('settings', this)" data-mr="WhatsApp सेटिंग्ज" data-en="WhatsApp Settings">WhatsApp सेटिंग्ज</button>
         </div>
 
         <div id="tab-appointments" class="admin-tab-pane">
+          <div class="admin-stats" id="adminStats"></div>
           <div class="table-wrap">
-            <table>
+            <table class="admin-table">
               <thead>
                 <tr>
                   <th>Token</th>
                   <th>Name</th>
                   <th>Mobile</th>
                   <th>Date &amp; Time</th>
+                  <th>Note</th>
                   <th>Status</th>
                   <th>Actions</th>
                 </tr>
