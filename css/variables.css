@@ -1,0 +1,45 @@
+/* ==========================================================
+   DESIGN TOKENS — SHANKAR MAHARAJ BAITHAK BOOKING
+   ========================================================== */
+:root {
+  /* Sacred Palette */
+  --bg-cream: #fdf8f0;
+  --bg-sand: #f7efe1;
+  --surface: #ffffff;
+  --surface-glass: rgba(253, 248, 240, 0.94);
+
+  --maroon: #5e171b;
+  --maroon-dark: #430f12;
+  --saffron: #d97706;
+  --saffron-soft: #fef3c7;
+  --gold: #c89d42;
+  --gold-light: #e7cfa0;
+
+  --text-main: #2d1f1a;
+  --text-muted: #6b574e;
+  --border: #e5d5bc;
+
+  /* Brand Actions & Status */
+  --whatsapp: #128c7e;
+  --whatsapp-dark: #0e6f64;
+  --danger: #b91c1c;
+  --success: #15803d;
+
+  /* Typography */
+  --font-mr: 'Noto Sans Devanagari', 'Inter', sans-serif;
+  --font-en: 'Inter', 'Noto Sans Devanagari', sans-serif;
+  --font-serif: 'Cinzel', 'Cormorant Garamond', 'Noto Sans Devanagari', serif;
+
+  /* Spacing & Layout */
+  --max-width: 1120px;
+  --navbar-height: 74px;
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius: 16px;
+  --radius-pill: 999px;
+
+  /* Shadows & Transitions */
+  --shadow-soft: 0 12px 35px rgba(94, 23, 27, 0.08);
+  --shadow-modal: 0 25px 60px rgba(0, 0, 0, 0.25);
+  --transition-fast: 0.2s ease;
+}

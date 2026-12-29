@@ -1,0 +1,119 @@
+/* ==========================================================
+   MASTER STYLESHEET — SHANKAR MAHARAJ BAITHAK BOOKING
+   Modular Architecture matching Aryaman & DesignFoundry
+   ========================================================== */
+
+@import url("./variables.css");
+@import url("./components/buttons.css");
+@import url("./components/cards.css");
+@import url("./navbar.css");
+@import url("./hero.css");
+@import url("./about.css");
+@import url("./booking.css");
+@import url("./venue.css");
+@import url("./modals.css");
+@import url("./footer.css");
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--navbar-height);
+}
+
+body {
+  font-family: var(--font-mr);
+  background: var(--bg-cream);
+  color: var(--text-main);
+  line-height: 1.65;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body.en-mode {
+  font-family: var(--font-en);
+}
+
+.serif-heading {
+  font-family: var(--font-serif);
+}
+
+/* Accessibility Skip Link */
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: 2000;
+  padding: 10px 18px;
+  background: var(--maroon);
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: var(--radius-pill);
+  transition: top var(--transition-fast);
+}
+
+.skip-link:focus {
+  top: 16px;
+}
+
+/* Scroll Progress Bar */
+.scroll-progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 0%;
+  height: 3px;
+  background: linear-gradient(90deg, var(--saffron), var(--gold), var(--maroon));
+  z-index: 1500;
+  transition: width 0.08s linear;
+}
+
+/* Shared Section Layout */
+.section {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 3.5rem 1.25rem;
+  min-height: calc(100vh - var(--navbar-height));
+  min-height: calc(100dvh - var(--navbar-height));
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 2.25rem;
+}
+
+.section-title span {
+  display: inline-block;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--saffron);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.35rem;
+}
+
+.section-title h2 {
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  color: var(--maroon);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}

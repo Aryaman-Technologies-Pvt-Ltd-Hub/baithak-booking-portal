@@ -1,0 +1,85 @@
+/* ==========================================================
+   ABOUT SECTION
+   ========================================================== */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 2rem;
+  align-items: stretch;
+}
+
+.about-bio-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.about-lead {
+  margin-bottom: 1rem;
+  font-size: 1.02rem;
+  line-height: 1.75;
+}
+
+.about-sub {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+.about-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  padding-top: 1.15rem;
+  border-top: 1px dashed var(--border);
+}
+
+.highlight-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.45rem 0.9rem;
+  background: var(--bg-sand);
+  border: 1px solid var(--gold-light);
+  border-radius: var(--radius-pill);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--maroon);
+}
+
+.highlight-pill i {
+  color: var(--saffron);
+}
+
+.lotus-media {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--gold-light);
+  margin-bottom: 1rem;
+}
+
+.lotus-media img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.sacred-main {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--maroon-dark);
+}
+
+@media (max-width: 820px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .about-highlights {
+    gap: 0.5rem;
+  }
+  .highlight-pill {
+    font-size: 0.82rem;
+  }
+}

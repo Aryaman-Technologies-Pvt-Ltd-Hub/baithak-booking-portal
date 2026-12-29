@@ -1,0 +1,91 @@
+/* ==========================================================
+   SITE CORE — Language Toggle, Scroll Progress, Mobile Nav & Modals
+   ========================================================== */
+(function () {
+  window.SM_SLOTS = ['5:00 PM', '5:30 PM', '6:00 PM', '6:30 PM', '7:00 PM', '7:30 PM', '8:00 PM'];
+  window.currentLang = localStorage.getItem('sm_lang') || 'mr';
+
+  window.getNextThursdayISO = function () {
+    const d = new Date();
+    const day = d.getDay();
+    const diff = (4 - day + 7) % 7 || 7;
+    d.setDate(d.getDate() + diff);
+    return d.toISOString().split('T')[0];
+  };
+
+  window.setLang = function (lang) {
+    window.currentLang = lang;
+    localStorage.setItem('sm_lang', lang);
+    document.documentElement.lang = lang;
+    document.body.classList.toggle('en-mode', lang === 'en');
+
+    const btnMr = document.getElementById('btn-mr');
+    const btnEn = document.getElementById('btn-en');
+    if (btnMr) btnMr.classList.toggle('active', lang === 'mr');
+    if (btnEn) btnEn.classList.toggle('active', lang === 'en');
+
+    document.querySelectorAll('[data-mr]').forEach((el) => {
+      const val = el.getAttribute('data-' + lang);
+      if (val !== null) el.textContent = val;
+    });
+
+    document.querySelectorAll('[data-placeholder-mr]').forEach((el) => {
+      const val = el.getAttribute('data-placeholder-' + lang);
+      if (val !== null) el.setAttribute('placeholder', val);
+    });
+  };
+
+  window.openModal = function (id) {
+    const modal = document.getElementById(id);
+    if (modal) modal.classList.add('show');
+  };
+
+  window.closeModal = function (id) {
+    const modal = document.getElementById(id);
+    if (modal) modal.classList.remove('show');
+  };
+
+  document.addEventListener('DOMContentLoaded', () => {
+    window.setLang(window.currentLang);
+
+    // Scroll progress bar
+    const progressBar = document.getElementById('scrollProgressBar');
+    if (progressBar) {
+      window.addEventListener('scroll', () => {
+        const scrollTop = window.scrollY;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = docHeight > 0 ? Math.min(100, (scrollTop / docHeight) * 100) : 0;
+        progressBar.style.width = pct + '%';
+      }, { passive: true });
+    }
+
+    // Mobile nav toggle
+    const mobileBtn = document.getElementById('mobileMenuBtn');
+    const navMenu = document.getElementById('navMenu');
+    if (mobileBtn && navMenu) {
+      mobileBtn.addEventListener('click', () => {
+        const isOpen = navMenu.classList.toggle('open');
+        mobileBtn.setAttribute('aria-expanded', String(isOpen));
+      });
+      navMenu.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => {
+          navMenu.classList.remove('open');
+          mobileBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
+
+    // Close modal on backdrop click or Escape
+    document.querySelectorAll('.modal-overlay').forEach((overlay) => {
+      overlay.addEventListener('click', (e) => {
+        if (e.target === overlay) overlay.classList.remove('show');
+      });
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        document.querySelectorAll('.modal-overlay.show').forEach((m) => m.classList.remove('show'));
+      }
+    });
+  });
+})();

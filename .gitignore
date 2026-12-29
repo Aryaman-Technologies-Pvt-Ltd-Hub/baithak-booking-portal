@@ -1,0 +1,14 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Logs & Environment
+*.log
+.env
+.env.*
+
+# Optional Local Tooling
+node_modules/

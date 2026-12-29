@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>|| श्री शंकर महाराज प्रसन्न || बैठक नियोजन —  ॲड. चैतन्य दीक्षित</title>
+  <meta name="description" content="श्री सद्गुरु शंकर महाराज कृपाशीर्वादाने,  ॲड. चैतन्य दीक्षित यांचे गुरुवार सायंकाळचे आध्यात्मिक मार्गदर्शन (बैठक) — मॉडेल कॉलनी, पुणे." />
+  <meta name="theme-color" content="#5e171b" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="|| श्री शंकर महाराज प्रसन्न || बैठक नियोजन —  ॲड. चैतन्य दीक्षित" />
+  <meta property="og:description" content="Thursday evening spiritual guidance (Baithak) booking portal for Adv. Chaitanya Dixit, Model Colony, Pune." />
+
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="scroll-progress-bar" id="scrollProgressBar" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar" aria-label="Primary Navigation">
+    <div class="nav-container">
+      <a href="#home" class="brand">
+        <img src="images/favicon.svg" alt="Shree Shankar Maharaj Krupa" width="38" height="38" />
+        <div>
+          <div class="brand-title" data-mr="श्री शंकर महाराज कृपा" data-en="Shree Shankar Maharaj Krupa">श्री शंकर महाराज कृपा</div>
+          <div class="brand-sub" data-mr=" ॲड. चैतन्य दीक्षित — बैठक नियोजन" data-en="Adv. Chaitanya Dixit — Guidance Booking"> ॲड. चैतन्य दीक्षित — बैठक नियोजन</div>
+        </div>
+      </a>
+
+      <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false"><i class="bi bi-list"></i></button>
+
+      <div class="nav-menu" id="navMenu">
+        <div class="nav-links">
+          <a href="#about" data-mr="परिचय" data-en="About">परिचय</a>
+          <a href="#booking" data-mr="बैठक नोंदणी" data-en="Book Slot">बैठक नोंदणी</a>
+          <a href="#venue" data-mr="वेळ व पत्ता" data-en="Timings & Venue">वेळ व पत्ता</a>
+        </div>
+
+        <div class="nav-actions">
+          <div class="lang-toggle" role="group" aria-label="Language switch">
+            <span class="lang-icon" aria-hidden="true"><i class="bi bi-globe2"></i></span>
+            <button type="button" class="lang-btn active" id="btn-mr" onclick="setLang('mr')">मराठी</button>
+            <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+          </div>
+          <button type="button" class="btn-admin-nav" onclick="openAdminModal()">
+            <i class="bi bi-shield-lock" aria-hidden="true"></i>
+            <span data-mr=" ॲडमिन" data-en="Admin"> ॲडमिन</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" id="home">
+    <div class="hero-bg-right" aria-hidden="true">
+      <img src="images/shankar-maharaj.jpg" alt="" />
+    </div>
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="invocation-strip" aria-label="Sacred Invocation">
+          <img src="images/lotus-emblem.svg" alt="" class="invocation-emblem" width="48" height="48" aria-hidden="true" />
+          <div class="invocation-names">
+            <div class="inv-top">॥ श्री स्वामी समर्थ ॥</div>
+            <div class="inv-primary">॥ श्री शंकर महाराज प्रसन्न ॥</div>
+            <div class="inv-sub">॥ जय सद्गुरु चिले महाराज ॥</div>
+          </div>
+        </div>
+        <h1 class="serif-heading" data-mr=" ॲड. चैतन्य दीक्षित यांचे आध्यात्मिक मार्गदर्शन (बैठक)" data-en="Spiritual Guidance (Baithak) with Adv. Chaitanya Dixit">
+           ॲड. चैतन्य दीक्षित यांचे आध्यात्मिक मार्गदर्शन (बैठक)
+        </h1>
+        <p data-mr="श्री सद्गुरु शंकर महाराजांच्या कृपाशीर्वादाने, दर गुरुवारी सायंकाळी मॉडेल कॉलनी, पुणे येथील कार्यालयात वैयक्तिक मार्गदर्शन बैठकीचे आयोजन केले जाते. आपली वेळ पूर्वनोंदणी करून घ्या."
+           data-en="With the divine blessings of Shree Sadguru Shankar Maharaj, personal guidance sessions (Baithak) are held primarily on Thursday evenings at Model Colony, Pune. Please pre-book your appointment.">
+          श्री सद्गुरु शंकर महाराजांच्या कृपाशीर्वादाने, दर गुरुवारी सायंकाळी मॉडेल कॉलनी, पुणे येथील कार्यालयात वैयक्तिक मार्गदर्शन बैठकीचे आयोजन केले जाते. आपली वेळ पूर्वनोंदणी करून घ्या.
+        </p>
+        <div class="hero-actions">
+          <a href="#booking" class="btn btn-primary" data-mr="ऑनलाईन बैठक नोंदवा" data-en="Book Appointment Online">ऑनलाईन बैठक नोंदवा</a>
+          <button type="button" class="btn btn-whatsapp" onclick="handleWhatsAppClick('Hi / नमस्कार - मला गुरुवार सायंकाळच्या बैठकीची वेळ हवी आहे.')" data-mr="WhatsApp वर नोंदणी करा" data-en="Book via WhatsApp">WhatsApp वर नोंदणी करा</button>
+          <button type="button" class="btn btn-outline" onclick="openWaSimModal()" data-mr="WhatsApp फ्लो प्रिव्ह्यू" data-en="WhatsApp Flow Preview">WhatsApp फ्लो प्रिव्ह्यू</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="section-title">
+        <span data-mr="आध्यात्मिक सेवा" data-en="Divine Guidance">आध्यात्मिक सेवा</span>
+        <h2 class="serif-heading" data-mr=" ॲड. चैतन्य दीक्षित यांच्याविषयी" data-en="About Advocate Chaitanya Dixit"> ॲड. चैतन्य दीक्षित यांच्याविषयी</h2>
+      </div>
+      <div class="about-grid">
+        <div class="card about-bio-card">
+          <p class="about-lead" data-mr=" ॲड. चैतन्य दीक्षित हे श्री सद्गुरु शंकर महाराज यांच्या कृपाशीर्वादाने भक्तांना आध्यात्मिक व वैयक्तिक जीवनातील अडचणींवर सखोल व शांत मार्गदर्शन करतात. प्रत्येक गुरुवार सायंकाळी होणारी ही बैठक केवळ पूर्वनोंदणी केलेल्या भक्तांसाठी मर्यादित असते, जेणेकरून प्रत्येकाला पुरेसा वेळ आणि एकांत मार्गदर्शन मिळेल."
+             data-en="Advocate Chaitanya Dixit guides devotees through spiritual and personal challenges with the grace and blessings of Shree Sadguru Shankar Maharaj. The Thursday evening Baithak is strictly by prior appointment so every devotee receives dedicated time and peaceful guidance.">
+             ॲड. चैतन्य दीक्षित हे श्री सद्गुरु शंकर महाराज यांच्या कृपाशीर्वादाने भक्तांना आध्यात्मिक व वैयक्तिक जीवनातील अडचणींवर सखोल व शांत मार्गदर्शन करतात. प्रत्येक गुरुवार सायंकाळी होणारी ही बैठक केवळ पूर्वनोंदणी केलेल्या भक्तांसाठी मर्यादित असते, जेणेकरून प्रत्येकाला पुरेसा वेळ आणि एकांत मार्गदर्शन मिळेल.
+          </p>
+          <p class="about-sub" data-mr="या वेब पोर्टलवरून अथवा WhatsApp द्वारे आपण सहज आपली वेळ आरक्षित करू शकता आणि आपला टोकन क्रमांक प्राप्त करू शकता."
+             data-en="You can conveniently reserve your Thursday evening slot and receive a confirmation Token ID either directly through this web portal or via WhatsApp once activated.">
+            या वेब पोर्टलवरून अथवा WhatsApp द्वारे आपण सहज आपली वेळ आरक्षित करू शकता आणि आपला टोकन क्रमांक प्राप्त करू शकता.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-pill">
+              <i class="bi bi-calendar-check" aria-hidden="true"></i>
+              <span data-mr="दर गुरुवार सायंकाळी" data-en="Thursday Evenings">दर गुरुवार सायंकाळी</span>
+            </div>
+            <div class="highlight-pill">
+              <i class="bi bi-clock" aria-hidden="true"></i>
+              <span data-mr="५:०० ते ८:३०" data-en="5:00 PM – 8:30 PM">५:०० ते ८:३०</span>
+            </div>
+            <div class="highlight-pill">
+              <i class="bi bi-geo-alt" aria-hidden="true"></i>
+              <span data-mr="मॉडेल कॉलनी, पुणे" data-en="Model Colony, Pune">मॉडेल कॉलनी, पुणे</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card lotus-card">
+          <div class="lotus-media">
+            <img src="images/hero-baithak.jpg" alt="Traditional Baithak Sanctuary" loading="lazy" />
+          </div>
+          <div class="sacred-lines">
+            <div>॥ श्री स्वामी समर्थ ॥</div>
+            <div class="sacred-main">॥ श्री शंकर महाराज प्रसन्न ॥</div>
+            <div>॥ जय सद्गुरु चिले महाराज ॥</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="section" id="booking">
+      <div class="section-title">
+        <span data-mr="पूर्वनोंदणी" data-en="Appointment Reservation">पूर्वनोंदणी</span>
+        <h2 class="serif-heading" data-mr="गुरुवार सायंकाळ बैठक नोंदणी" data-en="Thursday Evening Baithak Booking">गुरुवार सायंकाळ बैठक नोंदणी</h2>
+      </div>
+
+      <div class="booking-grid">
+        <div class="card">
+          <form id="bookingForm" onsubmit="submitBooking(event)">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="devoteeName" data-mr="भक्ताचे पूर्ण नाव *" data-en="Full Name *">भक्ताचे पूर्ण नाव *</label>
+                <input type="text" id="devoteeName" class="form-control" required placeholder="उदा. राजेश कुलकर्णी" data-placeholder-mr="उदा. राजेश कुलकर्णी" data-placeholder-en="e.g. Rajesh Kulkarni" />
+              </div>
+
+              <div class="form-group">
+                <label for="devoteePhone" data-mr="मोबाईल / WhatsApp क्रमांक *" data-en="Mobile / WhatsApp Number *">मोबाईल / WhatsApp क्रमांक *</label>
+                <input type="tel" id="devoteePhone" class="form-control" required placeholder="10 अंकी मोबाईल क्रमांक" data-placeholder-mr="10 अंकी मोबाईल क्रमांक" data-placeholder-en="10-digit mobile number" pattern="[0-9]{10}" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="bookingDate" data-mr="बैठकीची तारीख निवडा (मुख्यत्वे गुरुवार) *" data-en="Select Date (Primarily Thursdays) *">बैठकीची तारीख निवडा (मुख्यत्वे गुरुवार) *</label>
+              <input type="date" id="bookingDate" class="form-control" required onchange="renderSlots()" />
+              <div class="notice-box" id="thursdayNotice" data-mr="सूचना: बैठक मुख्यत्वे दर गुरुवारी सायंकाळीच होते. आपण निवडलेला दिवस गुरुवार नाही; कृपया गुरुवारची तारीख निवडा अथवा पुष्टीसाठी प्रतीक्षा करा." data-en="Note: Baithak is held primarily on Thursday evenings. The selected date is not a Thursday; please choose a Thursday for assured availability.">
+                सूचना: बैठक मुख्यत्वे दर गुरुवारी सायंकाळीच होते. आपण निवडलेला दिवस गुरुवार नाही; कृपया गुरुवारची तारीख निवडा अथवा पुष्टीसाठी प्रतीक्षा करा.
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label data-mr="सायंकाळची उपलब्ध वेळ निवडा *" data-en="Select Available Evening Slot *">सायंकाळची उपलब्ध वेळ निवडा *</label>
+              <div class="slots-grid" id="slotsContainer"></div>
+              <input type="hidden" id="selectedSlot" required />
+            </div>
+
+            <div class="form-group">
+              <label for="devoteeNote" data-mr="विषय / थोडक्यात टीप (ऐच्छिक)" data-en="Purpose / Brief Note (Optional)">विषय / थोडक्यात टीप (ऐच्छिक)</label>
+              <textarea id="devoteeNote" class="form-control" rows="2" placeholder="उदा. वैयक्तिक मार्गदर्शन / आरोग्य / कौटुंबिक विषय" data-placeholder-mr="उदा. वैयक्तिक मार्गदर्शन / आरोग्य / कौटुंबिक विषय" data-placeholder-en="e.g. Personal guidance / Health / Family matter"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;" data-mr="बैठक नोंदणी निश्चित करा" data-en="Confirm Appointment Request">बैठक नोंदणी निश्चित करा</button>
+          </form>
+
+          <div class="confirmation-box" id="confirmationBox">
+            <div style="font-size: 2.2rem; color: var(--success); margin-bottom: 0.35rem;"><i class="bi bi-check-circle-fill"></i></div>
+            <h3 class="serif-heading" style="color: var(--maroon);" data-mr="आपली नोंदणी यशस्वीरित्या झाली आहे!" data-en="Your Appointment Request is Confirmed!">आपली नोंदणी यशस्वीरित्या झाली आहे!</h3>
+            <div style="color: var(--saffron); font-weight: 600; font-size: 0.9rem; margin-top: 0.25rem;">
+              ॥ श्री स्वामी समर्थ ॥ • ॥ श्री शंकर महाराज प्रसन्न ॥ • ॥ जय सद्गुरु चिले महाराज ॥
+            </div>
+            <div class="token-badge" id="confToken">SM-2026-0000</div>
+            <p id="confDetails" style="font-size: 0.92rem; color: var(--text-muted); margin-bottom: 1.25rem;"></p>
+            <div style="display: flex; gap: 0.65rem; justify-content: center; flex-wrap: wrap;">
+              <button type="button" class="btn btn-whatsapp" id="confWaBtn">
+                <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                <span data-mr="WhatsApp वर पुष्टी पाठवा" data-en="Send Confirmation on WhatsApp">WhatsApp वर पुष्टी पाठवा</span>
+              </button>
+              <button type="button" class="btn btn-outline" onclick="resetBookingForm()">
+                <i class="bi bi-plus-circle" aria-hidden="true"></i>
+                <span data-mr="नवीन नोंदणी" data-en="New Booking">नवीन नोंदणी</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Side Guide -->
+        <aside class="card guide-card" style="background: var(--bg-sand);">
+          <h3 class="serif-heading" style="color: var(--maroon); margin-bottom: 1rem;" data-mr="महत्त्वाच्या सूचना" data-en="Important Guidelines">महत्त्वाच्या सूचना</h3>
+          <ul class="guidelines-list">
+            <li>
+              <i class="bi bi-calendar2-week" aria-hidden="true"></i>
+              <span data-mr="बैठक मुख्यत्वे दर गुरुवारी सायंकाळी ५:०० ते ८:३० या वेळेत होते." data-en="Baithak is primarily held on Thursdays from 5:00 PM to 8:30 PM.">बैठक मुख्यत्वे दर गुरुवारी सायंकाळी ५:०० ते ८:३० या वेळेत होते.</span>
+            </li>
+            <li>
+              <i class="bi bi-alarm" aria-hidden="true"></i>
+              <span data-mr="कृपया आपल्या निर्धारित वेळेपूर्वी १० मिनिटे मॉडेल कॉलनी कार्यालयात उपस्थित राहा." data-en="Please arrive at the Model Colony office 10 minutes prior to your slot.">कृपया आपल्या निर्धारित वेळेपूर्वी १० मिनिटे मॉडेल कॉलनी कार्यालयात उपस्थित राहा.</span>
+            </li>
+            <li>
+              <i class="bi bi-whatsapp" aria-hidden="true"></i>
+              <span data-mr="WhatsApp बुकिंग सेवा सक्रिय झाल्यावर थेट संदेशाद्वारेही वेळ नोंदवता येईल." data-en="Once WhatsApp booking is active, you can also reserve slots directly via chat.">WhatsApp बुकिंग सेवा सक्रिय झाल्यावर थेट संदेशाद्वारेही वेळ नोंदवता येईल.</span>
+            </li>
+          </ul>
+          <div class="notice-box info" style="margin-top: 1.25rem;" data-mr="कृपया गुरुवार सायंकाळच्या बैठकीसाठी या वेब पोर्टलवरून थेट नोंदणी करा आणि आपला टोकन क्रमांक जतन करून ठेवा." data-en="Please book your Thursday evening Baithak slot directly through this web portal and save your confirmation Token ID.">
+            कृपया गुरुवार सायंकाळच्या बैठकीसाठी या वेब पोर्टलवरून थेट नोंदणी करा आणि आपला टोकन क्रमांक जतन करून ठेवा.
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Timings & Venue -->
+    <section class="section" id="venue">
+      <div class="section-title">
+        <span data-mr="संपर्क व स्थळ" data-en="Visit Us">संपर्क व स्थळ</span>
+        <h2 class="serif-heading" data-mr="बैठकीची वेळ व कार्यालयाचा पत्ता" data-en="Baithak Timings & Office Address">बैठकीची वेळ व कार्यालयाचा पत्ता</h2>
+      </div>
+      <div class="venue-grid">
+        <div class="venue-details">
+          <div class="card info-item">
+            <div class="info-icon" aria-hidden="true"><i class="bi bi-geo-alt-fill"></i></div>
+            <div>
+              <h3 data-mr="बैठकीचे ठिकाण" data-en="Guidance Venue">बैठकीचे ठिकाण</h3>
+              <p data-mr=" ॲड. चैतन्य दीक्षित यांचे कार्यालय, मॉडेल कॉलनी, शिवाजीनगर, पुणे — ४११०१६" data-en="Advocate Chaitanya Dixit's Office, Model Colony, Shivajinagar, Pune – 411016">
+                 ॲड. चैतन्य दीक्षित यांचे कार्यालय, मॉडेल कॉलनी, शिवाजीनगर, पुणे — ४११०१६
+              </p>
+              <a class="venue-map-link" href="https://www.google.com/maps/search/?api=1&query=Model+Colony+Shivajinagar+Pune+411016" target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+                <span data-mr="Google Maps वर पहा" data-en="Open in Google Maps">Google Maps वर पहा</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="card info-item">
+            <div class="info-icon" aria-hidden="true"><i class="bi bi-clock-fill"></i></div>
+            <div>
+              <h3 data-mr="बैठकीची वेळ" data-en="Session Timings">बैठकीची वेळ</h3>
+              <p data-mr="केवळ गुरुवार (सायंकाळी): ५:०० ते ८:३० वाजेपर्यंत (पूर्वनोंदणी आवश्यक)" data-en="Thursdays Only (Evening): 5:00 PM to 8:30 PM (Prior Appointment Required)">
+                केवळ गुरुवार (सायंकाळी): ५:०० ते ८:३० वाजेपर्यंत (पूर्वनोंदणी आवश्यक)
+              </p>
+            </div>
+          </div>
+
+          <div class="card info-item">
+            <div class="info-icon" aria-hidden="true"><i class="bi bi-person-check-fill"></i></div>
+            <div>
+              <h3 data-mr="उपस्थिती सूचना" data-en="Arrival & Etiquette">उपस्थिती सूचना</h3>
+              <p data-mr="कृपया आपल्या टोकन वेळेपूर्वी १० मिनिटे उपस्थित राहा आणि मोबाईल सायलेंट ठेवा." data-en="Please arrive 10 minutes before your token time and keep mobile phones on silent.">
+                कृपया आपल्या टोकन वेळेपूर्वी १० मिनिटे उपस्थित राहा आणि मोबाईल सायलेंट ठेवा.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card venue-map-card">
+          <iframe
+            title="Model Colony, Pune Map"
+            src="https://maps.google.com/maps?q=Model%20Colony%2C%20Shivajinagar%2C%20Pune%20411016&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-inv">॥ श्री स्वामी समर्थ ॥ • ॥ श्री शंकर महाराज प्रसन्न ॥ • ॥ जय सद्गुरु चिले महाराज ॥</div>
+
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand-head">
+            <img src="images/favicon.svg" alt="" width="34" height="34" aria-hidden="true" />
+            <div>
+              <div class="footer-brand-title" data-mr="श्री शंकर महाराज कृपा" data-en="Shree Shankar Maharaj Krupa">श्री शंकर महाराज कृपा</div>
+              <div class="footer-brand-sub" data-mr=" ॲड. चैतन्य दीक्षित — बैठक नियोजन" data-en="Adv. Chaitanya Dixit — Guidance Booking"> ॲड. चैतन्य दीक्षित — बैठक नियोजन</div>
+            </div>
+          </div>
+          <p class="footer-desc" data-mr="श्री सद्गुरु शंकर महाराज यांच्या कृपाशीर्वादाने मॉडेल कॉलनी, पुणे येथे गुरुवार सायंकाळचे वैयक्तिक आध्यात्मिक मार्गदर्शन." data-en="Personal spiritual guidance sessions (Baithak) held on Thursday evenings at Model Colony, Pune, with the blessings of Shree Sadguru Shankar Maharaj.">
+            श्री सद्गुरु शंकर महाराज यांच्या कृपाशीर्वादाने मॉडेल कॉलनी, पुणे येथे गुरुवार सायंकाळचे वैयक्तिक आध्यात्मिक मार्गदर्शन.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-mr="द्रुत दुवे" data-en="Quick Links">द्रुत दुवे</h4>
+          <ul>
+            <li><a href="#home" data-mr="मुख्य पृष्ठ" data-en="Home">मुख्य पृष्ठ</a></li>
+            <li><a href="#about" data-mr="परिचय" data-en="About">परिचय</a></li>
+            <li><a href="#booking" data-mr="बैठक नोंदणी" data-en="Book Slot">बैठक नोंदणी</a></li>
+            <li><a href="#venue" data-mr="वेळ व पत्ता" data-en="Timings & Venue">वेळ व पत्ता</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-mr="बैठक माहिती" data-en="Session Info">बैठक माहिती</h4>
+          <ul class="footer-info-list">
+            <li><i class="bi bi-clock" aria-hidden="true"></i> <span data-mr="गुरुवार: सायं. ५:०० ते ८:३०" data-en="Thursdays: 5:00 PM – 8:30 PM">गुरुवार: सायं. ५:०० ते ८:३०</span></li>
+            <li><i class="bi bi-geo-alt" aria-hidden="true"></i> <span data-mr="मॉडेल कॉलनी, पुणे — ४११०१६" data-en="Model Colony, Pune – 411016">मॉडेल कॉलनी, पुणे — ४११०१६</span></li>
+            <li>
+              <button type="button" class="footer-link-btn" onclick="handleWhatsAppClick('Hi / नमस्कार - मला गुरुवार सायंकाळच्या बैठकीची वेळ हवी आहे.')">
+                <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                <span data-mr="WhatsApp संपर्क" data-en="WhatsApp Enquiry">WhatsApp संपर्क</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p data-mr="© २०२६  ॲड. चैतन्य दीक्षित कार्यालय, मॉडेल कॉलनी, पुणे. सर्व हक्क राखीव." data-en="© 2026 Adv. Chaitanya Dixit Office, Model Colony, Pune. All rights reserved.">
+          © २०२६  ॲड. चैतन्य दीक्षित कार्यालय, मॉडेल कॉलनी, पुणे. सर्व हक्क राखीव.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Unconfigured WhatsApp Notice Modal -->
+  <div class="modal-overlay" id="waNoticeModal" role="dialog" aria-modal="true" aria-labelledby="waNoticeTitle">
+    <div class="modal-box small" style="text-align: center;">
+      <button type="button" class="modal-close" aria-label="Close" onclick="closeModal('waNoticeModal')">&times;</button>
+      <div style="font-size: 2rem; color: var(--whatsapp); margin-bottom: 0.5rem;"><i class="bi bi-whatsapp"></i></div>
+      <h3 id="waNoticeTitle" class="serif-heading" style="color: var(--maroon); margin-bottom: 0.5rem;" data-mr="WhatsApp क्रमांक लवकरच उपलब्ध" data-en="WhatsApp Number Coming Soon">WhatsApp क्रमांक लवकरच उपलब्ध</h3>
+      <p style="font-size: 0.92rem; color: var(--text-muted); margin-bottom: 1.25rem;" data-mr="सध्या अधिकृत WhatsApp बुकिंग क्रमांक लवकरच सक्रिय होईल. तोपर्यंत कृपया वेब पोर्टलवरून बैठक नोंदवा." data-en="The official WhatsApp booking number will be available shortly. Meanwhile, please book directly through the web portal.">
+        सध्या अधिकृत WhatsApp बुकिंग क्रमांक लवकरच सक्रिय होईल. तोपर्यंत कृपया वेब पोर्टलवरून बैठक नोंदवा.
+      </p>
+      <a href="#booking" class="btn btn-primary" onclick="closeModal('waNoticeModal')" data-mr="ऑनलाईन नोंदणी करा" data-en="Book Online">ऑनलाईन नोंदणी करा</a>
+    </div>
+  </div>
+
+  <!-- WhatsApp Flow Simulator Modal -->
+  <div class="modal-overlay" id="waSimModal" role="dialog" aria-modal="true" aria-labelledby="waSimTitle">
+    <div class="modal-box small">
+      <button type="button" class="modal-close" aria-label="Close" onclick="closeModal('waSimModal')">&times;</button>
+      <h3 id="waSimTitle" class="serif-heading" style="color: var(--maroon);" data-mr="WhatsApp बुकिंग फ्लो प्रिव्ह्यू" data-en="WhatsApp Booking Flow Preview">WhatsApp बुकिंग फ्लो प्रिव्ह्यू</h3>
+      <div class="wa-phone">
+        <div class="wa-header">
+          <div class="wa-avatar">ॐ</div>
+          <div>
+            <div style="font-weight: 600;">Shankar Maharaj Baithak</div>
+            <div style="font-size: 0.72rem; opacity: 0.85;">Automated Booking Flow</div>
+          </div>
+        </div>
+        <div class="wa-body" id="waSimBody">
+          <div class="wa-msg out">Hi / नमस्कार</div>
+          <div class="wa-msg in">
+            <strong>|| श्री शंकर महाराज प्रसन्न ||</strong><br />
+            जय सद्गुरु चिले महाराज • जय स्वामी समर्थ<br /><br />
+             ॲड. चैतन्य दीक्षित (मॉडेल कॉलनी, पुणे) यांच्या गुरुवार सायंकाळच्या बैठकीसाठी आपले स्वागत आहे.<br />
+            कृपया खालीलपैकी पर्याय निवडा:<br />
+            1. बैठक नोंदणी (Book Slot)<br />
+            2. बैठकीची वेळ व पत्ता
+          </div>
+          <div class="wa-msg out">1</div>
+          <div class="wa-msg in">
+            कृपया तुमची भाषा निवडा / Select language:<br />
+            • मराठी / English<br /><br />
+            पुढील उपलब्ध गुरुवार: <strong id="simNextThu"></strong><br />
+            उपलब्ध वेळा: 5:00 PM, 5:30 PM, 6:00 PM, 6:30 PM, 7:00 PM, 7:30 PM, 8:00 PM
+          </div>
+          <div class="wa-msg out">6:30 PM</div>
+          <div class="wa-msg in">
+            <i class="bi bi-check2-circle" style="color: var(--success);"></i> आपली नोंदणी निश्चित झाली!<br />
+            टोकन क्रमांक: <strong>SM-2026-1042</strong><br />
+            ठिकाण: मॉडेल कॉलनी कार्यालय, पुणे.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin Portal Modal -->
+  <div class="modal-overlay" id="adminModal" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle">
+    <div class="modal-box">
+      <button type="button" class="modal-close" aria-label="Close" onclick="closeModal('adminModal')">&times;</button>
+
+      <!-- Login View -->
+      <div id="adminLoginView" style="max-width: 360px; margin: 1.5rem auto; text-align: center;">
+        <h3 id="adminModalTitle" class="serif-heading" style="color: var(--maroon); margin-bottom: 1.15rem;" data-mr="अॅडमिन लॉगिन" data-en="Admin Portal Login">अॅडमिन लॉगिन</h3>
+        <div class="form-group" style="text-align: left;">
+          <label for="adminUser" data-mr="युझरनेम" data-en="Username">युझरनेम</label>
+          <input type="text" id="adminUser" class="form-control" placeholder="Username" autocomplete="username" />
+        </div>
+        <div class="form-group" style="text-align: left;">
+          <label for="adminPass" data-mr="पासवर्ड" data-en="Password">पासवर्ड</label>
+          <input type="password" id="adminPass" class="form-control" placeholder="••••••••" autocomplete="current-password" />
+        </div>
+        <button type="button" class="btn btn-primary" style="width: 100%;" onclick="adminLogin()" data-mr="लॉगिन करा" data-en="Login">लॉगिन करा</button>
+      </div>
+
+      <!-- Dashboard View -->
+      <div id="adminDashView" style="display: none;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; padding-right: 2rem;">
+          <h3 class="serif-heading" style="color: var(--maroon);"> ॲडमिन डॅशबोर्ड / Admin Dashboard</h3>
+          <button type="button" class="action-btn" onclick="adminLogout()">Logout</button>
+        </div>
+
+        <div class="admin-tabs">
+          <button type="button" class="admin-tab active" onclick="switchAdminTab('appointments', this)">Appointments</button>
+          <button type="button" class="admin-tab" onclick="switchAdminTab('slots', this)">Block Slots / Holidays</button>
+          <button type="button" class="admin-tab" onclick="switchAdminTab('settings', this)">WhatsApp Settings</button>
+        </div>
+
+        <div id="tab-appointments" class="admin-tab-pane">
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Token</th>
+                  <th>Name</th>
+                  <th>Mobile</th>
+                  <th>Date &amp; Time</th>
+                  <th>Status</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="adminApptRows"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div id="tab-slots" class="admin-tab-pane" style="display: none;">
+          <div class="form-group" style="max-width: 280px;">
+            <label for="adminBlockDate">Select Date to Block/Unblock Slots</label>
+            <input type="date" id="adminBlockDate" class="form-control" onchange="renderAdminBlockSlots()" />
+          </div>
+          <div class="slots-grid" id="adminBlockGrid"></div>
+          <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.75rem;">Click a slot pill to toggle Blocked / Available status for this date.</p>
+        </div>
+
+        <div id="tab-settings" class="admin-tab-pane" style="display: none; max-width: 440px;">
+          <div class="form-group">
+            <label for="adminWaNumber">Official WhatsApp Business Number (with country code, e.g., 9198XXXXXXXX)</label>
+            <input type="text" id="adminWaNumber" class="form-control" placeholder="Leave blank until ready" />
+          </div>
+          <button type="button" class="btn btn-whatsapp" onclick="saveWaSettings()">Save WhatsApp Number</button>
+          <p id="waSaveStatus" style="font-size: 0.84rem; color: var(--success); margin-top: 0.5rem;"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/site.js"></script>
+  <script src="js/sheets-api.js"></script>
+  <script src="js/booking.js"></script>
+  <script src="js/whatsapp.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
