@@ -58,13 +58,14 @@
 
 .invocation-strip {
   display: inline-flex;
-  flex-direction: row;
+  flex-direction: column;
   align-items: center;
-  gap: 1rem;
+  text-align: center;
+  gap: 0.55rem;
   margin-bottom: 1.35rem;
-  padding: 0.85rem 1.45rem;
+  padding: 0.95rem 1.75rem;
   border: 1px solid var(--gold-light);
-  border-left: 4px solid var(--maroon);
+  border-top: 3px solid var(--maroon);
   background: linear-gradient(135deg, rgba(255, 253, 248, 0.94), rgba(250, 240, 220, 0.86));
   backdrop-filter: blur(6px);
   border-radius: var(--radius-md);
@@ -179,8 +180,8 @@
   }
   .invocation-strip {
     max-width: 100%;
-    padding: 0.75rem 1rem;
-    gap: 0.75rem;
+    padding: 0.85rem 1.25rem;
+    gap: 0.45rem;
     margin-left: auto;
     margin-right: auto;
   }
