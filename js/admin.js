@@ -53,6 +53,8 @@
 
     document.getElementById('adminLoginView').style.display = 'none';
     document.getElementById('adminDashView').style.display = 'block';
+    const box = document.querySelector('#adminModal .modal-box');
+    if (box) box.classList.add('is-dashboard');
     document.getElementById('adminBlockDate').value = window.getNextThursdayISO();
     document.getElementById('adminWaNumber').value = window.getWaNumber();
     window.renderAdminAppts();
@@ -61,6 +63,8 @@
 
   window.adminLogout = function () {
     adminSession = { user: '', pass: '' };
+    const box = document.querySelector('#adminModal .modal-box');
+    if (box) box.classList.remove('is-dashboard');
     document.getElementById('adminDashView').style.display = 'none';
     document.getElementById('adminLoginView').style.display = 'block';
   };

@@ -34,11 +34,23 @@
 }
 
 .modal-box.admin-modal-box {
+  max-width: 440px;
+  width: 100%;
+  padding: 1.75rem;
+  transition: max-width 0.2s ease, min-height 0.2s ease;
+}
+
+.modal-box.admin-modal-box.is-dashboard {
   max-width: 1080px;
   width: 96vw;
   min-height: 82vh;
   max-height: 92vh;
   padding: 1.75rem 2rem;
+}
+
+#adminModalTitle,
+.admin-dash-header h3 {
+  font-family: var(--font-mr);
 }
 
 .admin-dash-header {
@@ -255,7 +267,7 @@ table {
 }
 
 @media (max-width: 720px) {
-  .modal-box.admin-modal-box {
+  .modal-box.admin-modal-box.is-dashboard {
     width: 100%;
     min-height: 88dvh;
     max-height: 94dvh;
