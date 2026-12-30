@@ -26,6 +26,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
+  padding-bottom: 1.5rem;
   pointer-events: none;
   z-index: 0;
 }
@@ -39,14 +40,6 @@
   object-position: center center;
   opacity: 0.98;
   filter: saturate(1.08) contrast(1.02);
-  -webkit-mask-image:
-    linear-gradient(to right, transparent 0%, #000 18%, #000 82%, transparent 100%),
-    linear-gradient(to bottom, transparent 0%, #000 6%, #000 97%, transparent 100%);
-  -webkit-mask-composite: source-in;
-  mask-image:
-    linear-gradient(to right, transparent 0%, #000 18%, #000 82%, transparent 100%),
-    linear-gradient(to bottom, transparent 0%, #000 6%, #000 97%, transparent 100%);
-  mask-composite: intersect;
 }
 
 .hero-inner {
@@ -155,7 +148,7 @@
   .hero {
     flex-direction: column;
     justify-content: flex-start;
-    padding: 1.25rem 1rem 2.25rem;
+    padding: 0.6rem 1rem 2.25rem;
   }
   .hero-bg-right {
     position: relative;
@@ -163,25 +156,18 @@
     right: auto;
     bottom: auto;
     width: 100%;
-    height: 210px;
-    margin-bottom: 0.75rem;
+    height: 245px;
+    padding-bottom: 0;
+    margin-bottom: 0.5rem;
     align-items: center;
     justify-content: center;
   }
   .hero-bg-right img {
     height: 100%;
     width: auto;
-    max-width: 240px;
-    opacity: 0.98;
+    max-width: 280px;
+    opacity: 1;
     object-fit: contain;
-    -webkit-mask-image:
-      linear-gradient(to right, transparent 0%, #000 10%, #000 90%, transparent 100%),
-      linear-gradient(to bottom, transparent 0%, #000 4%, #000 97%, transparent 100%);
-    -webkit-mask-composite: source-in;
-    mask-image:
-      linear-gradient(to right, transparent 0%, #000 10%, #000 90%, transparent 100%),
-      linear-gradient(to bottom, transparent 0%, #000 4%, #000 97%, transparent 100%);
-    mask-composite: intersect;
   }
   .hero-bg-right::after {
     background: linear-gradient(to bottom, rgba(253, 246, 233, 0.35) 0%, rgba(253, 248, 240, 0.92) 70%, var(--bg-cream) 100%);
