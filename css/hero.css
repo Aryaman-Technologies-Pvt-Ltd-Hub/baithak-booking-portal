@@ -33,14 +33,14 @@
 .hero-bg-right img {
   display: block;
   width: 100%;
-  max-width: 460px;
-  height: 86%;
-  object-fit: cover;
-  object-position: center 15%;
-  opacity: 0.84;
-  filter: saturate(1.18) contrast(1.04);
-  -webkit-mask-image: radial-gradient(ellipse 68% 72% at 50% 48%, #000 32%, rgba(0, 0, 0, 0.55) 60%, transparent 92%);
-  mask-image: radial-gradient(ellipse 68% 72% at 50% 48%, #000 32%, rgba(0, 0, 0, 0.55) 60%, transparent 92%);
+  max-width: 450px;
+  height: 88%;
+  object-fit: contain;
+  object-position: center center;
+  opacity: 0.92;
+  filter: saturate(1.1) contrast(1.03);
+  -webkit-mask-image: radial-gradient(ellipse 76% 80% at 50% 48%, #000 45%, rgba(0, 0, 0, 0.65) 72%, transparent 98%);
+  mask-image: radial-gradient(ellipse 76% 80% at 50% 48%, #000 45%, rgba(0, 0, 0, 0.65) 72%, transparent 98%);
 }
 
 .hero-inner {
